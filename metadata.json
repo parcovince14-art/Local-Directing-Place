@@ -1,0 +1,6 @@
+{
+  "name": "Daanbantayan Atlas",
+  "description": "Interactive local tourism discovery map and directory for Daanbantayan, Cebu using Google Maps Platform.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
